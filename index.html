@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WhatsApp UI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div id="chatListScreen">
+        <div class="header">
+          <div class="header-top">
+            <h1>WhatsApp</h1>
+          </div>
+          <div class="tabs">
+            <div class="active">Chats</div>
+            <div>Status</div>
+            <div>Calls</div>
+          </div>
+        </div>
+        <div class="chat-list">
+          <div class="chat" data-chat="Ankit" onclick="openChat(this)">
+            <div class="avatar">
+              <img src="image/img8.png" />
+            </div>
+            <div class="chat-content">
+              <div class="chat-header">
+                <span class="name">Ankit</span>
+                <span class="time" id="time-chat1"></span>
+              </div>
+              <div class="message" id="preview-chat1"></div>
+            </div>
+            <span class="unread" id="unread-chat1"></span>
+          </div>
+          <div class="chat" data-chat="Aman" onclick="openChat(this)">
+            <div class="avatar">
+              <img src="image/img5.png" />
+            </div>
+            <div class="chat-content">
+              <div class="chat-header">
+                <span class="name">Aman</span>
+                <span class="time" id="time-chat2"></span>
+              </div>
+              <div class="message" id="preview-chat2"></div>
+            </div>
+            <span class="unread" id="unread-chat2"></span>
+          </div>
+        </div>
+      </div>
+      <div id="chatScreen" class="chat-screen">
+        <div class="chat-header-bar">
+          <span class="back" onclick="goBack()">Back </span>
+          <span class="name" id="chatName"></span>
+        </div>
+        <div class="messages" id="messages"></div>
+        <div class="input-box">
+          <input type="text" id="msgInput" placeholder="Type a message" />
+          <button onclick="sendMessage()">➤</button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

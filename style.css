@@ -1,0 +1,194 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #eae6df;
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+.app {
+  width: 360px;
+  height: 640px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+.header {
+  background: #075e54;
+  color: white;
+  padding: 14px;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.tabs {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+}
+
+.tabs .active {
+  border-bottom: 2px solid white;
+}
+.chat {
+  display: flex;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.chat:hover {
+  background: #f5f5f5;
+}
+
+.avatar {
+  width: 45px;
+  height: 45px;
+  background: #ccc;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+.chat-content {
+  flex: 1;
+}
+
+.chat-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.name {
+  font-weight: 600;
+}
+
+.time {
+  font-size: 12px;
+  color: #777;
+}
+
+.message {
+  font-size: 13px;
+  color: #666;
+}
+
+.unread {
+  background: #25d366;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  display: none;
+}
+.fab {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+.chat-screen {
+  display: none;
+  flex-direction: column;
+  height: 100%;
+}
+
+.chat-header-bar {
+  background: #075e54;
+  color: white;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+
+}
+
+.back {
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+.messages {
+  flex: 1;
+  padding: 12px;
+  background: #efeae2;
+  overflow-y: auto;
+}
+
+.msg {
+  max-width: 70%;
+  padding: 8px 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  position: relative;
+}
+
+.sent {
+  background: #dcf8c6;
+  margin-left: auto;
+}
+
+.received {
+  background: white;
+}
+
+.msg-info {
+  font-size: 10px;
+  color: #666;
+  position: absolute;
+  bottom: 2px;
+  right: 6px;
+  display: flex;
+  gap: 4px;
+}
+
+.ticks {
+  color: #999;
+}
+
+.ticks.blue {
+  color: #34b7f1;
+}
+
+.input-box {
+  display: flex;
+  padding: 8px;
+  background: #f0f0f0;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+}
+
+.input-box button {
+  margin-left: 8px;
+  background: #25d366;
+  border: none;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 50%;
+}
+.avatar img{
+    width: 50px;
+    height: 40px;
+}
